@@ -1,0 +1,42 @@
+// ============================================
+// 主题配色变量（家庭阳台园艺管理小程序）
+// ============================================
+
+// 品牌主题色：自然绿色系
+$color-primary: #4CAF50;
+$color-primary-light: #81C784;
+$color-primary-dark: #388E3C;
+
+// 功能色
+$color-success: #4CAF50;
+$color-warning: #FF9800;
+$color-error: #F44336;
+$color-info: #2196F3;
+
+// 背景色
+$color-bg-page: #F1F8E9;
+$color-bg-card: #ffffff;
+$color-bg-hover: #E8F5E9;
+
+// 文本色
+$color-text-primary: #1B5E20;
+$color-text-secondary: #558B2F;
+$color-text-tertiary: #9E9E9E;
+$color-text-disabled: #C9CDD4;
+$color-text-white: #ffffff;
+
+// 边框色
+$color-border: #E8F5E9;
+$color-divider: #F1F8E9;
+
+// 业务相关变量
+$color-tag-recommend: #E8F5E9;
+$color-tag-recommend-text: #388E3C;
+$color-tag-hot: #FFF3E0;
+$color-tag-hot-text: #E65100;
+$color-tag-member: #FCE4EC;
+$color-tag-member-text: #C2185B;
+
+// 渐变
+$gradient-primary: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+$gradient-bg: linear-gradient(180deg, #E8F5E9 0%, $color-bg-page 100%);
